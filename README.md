@@ -1,8 +1,8 @@
 <div align="center">
 
-# Dr. Prabath Jayathissa
+# Dr Prabath Jayathissa
 
-### Physician | Health Informatician | Researcher | Software Developer
+### Physician | Health Informatician | Researcher | Bioinformatician | Software Developer
 
 **Connecting clinical knowledge, health data standards, biomedical research, and intelligent software.**
 
